@@ -278,7 +278,7 @@ const HomePage = () => {
             <img
               src={new URL('/images/profile.png', import.meta.url).href}
               alt="Raj Kumar Nishad"
-              className="block w-full max-w-[300px] h-auto object-contain rounded-full mx-auto shadow-2xl shadow-blue-500/20 animate-bounce "
+              className="block w-full max-w-[400px] h-auto object-contain rounded-full mx-auto shadow-2xl shadow-blue-500/20 animate-bounce "
               style={{
                 animation: "float 3s ease-in-out infinite",
               }} />

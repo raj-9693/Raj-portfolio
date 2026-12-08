@@ -30,6 +30,31 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
 
     {
       id: "1",
+      title: "Bridal-Booking",
+      description:
+  "Saanjh is a bridal mehndi and makeup studio website with a built-in admin panel. Brides can browse the portfolio, explore services and request a booking in three simple steps, which opens a pre-filled WhatsApp message. The studio team can edit every page's text, photos and sections themselves, with a live preview and no code.",
+      image:
+        "https://cdn.phototourl.com/member/2026-12-08-51bc2cf9-124c-45da-ac48-37c0e8164210.png",
+      technologies: ["React", "JavaScript", "REST-API", "Axios", "Vite", "CSS"],
+      githubUrl: "https://github.com/raj-9693",
+      videoUrl:
+        "https://bridal-booking-site.vercel.app/",
+     keyFeatures: [
+  "3-step booking flow with WhatsApp confirmation",
+  "Gallery with category filters and a photo lightbox",
+  "Admin panel to edit Home, Gallery, Reviews and more",
+  "Live desktop and mobile preview while editing",
+  "Multi-photo upload with draft and publish status",
+  "Hindi and English language toggle",
+  "Fully responsive, mobile-first design",
+],
+      platform: "Website / Mobile Web",
+       status: "In Progress",
+       demoLabel:"Project Overview"
+    },
+    
+    {
+      id: "2",
       title: "AuthNotes",
       description:
         "A notes and todo management app where users can sign up, log in, and create, edit, and delete their own notes and tasks. Built with a full CRUD workflow and authentication .",
@@ -51,8 +76,9 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
        status: "In Progress",
        demoLabel:"Project Overview"
     },
+
      {
-      id: "2",
+      id: "3",
       title: "NotepadX",
       description:
         "NotepadX is a rich notes, drawing, and task management app built using React, TypeScript, and AI-assisted development (GitHub Copilot). It combines text formatting, freehand drawing with customizable tools, and a daily task tracker  .",
@@ -73,7 +99,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
     },
 
      {
-      id: "3",
+      id: "4",
       title: "Competitions App ",
         keyFeaturesUrl:'https://expo.dev/accounts/raj-nishad/projects/competition-details/builds/a8acb444-c40c-4209-a413-a2ffd954a1de',
       urlName:'Android App (APK)',
@@ -96,7 +122,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       status: "Completed",
     },
      {
-      id: "4",
+      id: "5",
       title: "Task Management UI",
       
       description:
@@ -118,7 +144,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       status: "Completed",
     },
     {
-      id: "5",
+      id: "6",
       title: "InstaNews App",
       description:
         "A real-time news app using Retrofit and RecyclerView with search functionality.",
@@ -139,7 +165,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       status: "Completed",
     },
     {
-      id: "6",
+      id: "7",
       title: "Student Info App",
       description:
         "A Room Database app for storing and managing student records with BottomSheet UI.",
@@ -160,7 +186,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({
       status: "Completed",
     },
     {
-      id: "7",
+      id: "8",
       title: "Firebase Login System",
       description:
         "An authentication app using Firebase Auth for sign-up/login with user redirection.",
